@@ -1,4 +1,4 @@
-package sistemRental;
+package pert4;
 import java.util.Scanner;
 public class sistem {
     public static void main(String[] args){
