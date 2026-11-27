@@ -1,7 +1,6 @@
 # Pertemuan 5 - Encapsulation with Class (Concept)
 
 ## Materi Pembelajaran
-
 Encapsulation with Class (Concept)
 
 ## Live Coding Project
