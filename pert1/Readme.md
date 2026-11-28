@@ -3,7 +3,7 @@
 ## Materi
 Pengenalan Java, Tipe Data, Variabel, dan Expression
 
-## Live Coding Project
+## Live Coding Quiz
 **Quiz Perhitungan Matematika**
 
 Pada pertemuan ini, live coding dilakukan dengan mengerjakan tiga soal quiz. Setiap soal berisi perhitungan matematika sederhana dengan menerapkan tipe data, variabel, dan operator aritmatika.
