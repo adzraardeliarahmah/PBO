@@ -6,7 +6,7 @@ Function and Parameter
 ## Live Coding Project
 **Sistem Rental Mobil**
 
-Pada pertemuan ini, project Sistem Rental Mobil dikembangkan dengan menerapkan konsep Function dan Parameter.
+Pada pertemuan ini, project Sistem Rental Mobil dikembangkan dengan menerapkan materi Function dan Parameter.
 
 ## Implementasi Materi
 
