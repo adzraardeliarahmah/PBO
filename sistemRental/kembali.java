@@ -1,7 +1,8 @@
 package sistemRental;
 import java.util.Scanner;
 public class kembali extends daftarMobil {
-    public void PengembalianRental(Scanner rntl, mobil mobil1, mobil mobil2){
+    @Override 
+    public void proses(Scanner rntl, mobil mobil1, mobil mobil2){
         
         System.out.println("    PENGEMBALIAN MOBIL   ");
         tampildaftarMobil(mobil1, mobil2);

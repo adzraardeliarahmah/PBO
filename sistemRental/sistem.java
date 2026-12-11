@@ -7,8 +7,8 @@ public class sistem {
         mobil mobil1 = new mobil("TOYOTA","AVANZA",200000);
         mobil mobil2 = new mobil("HONDA", "BRIO",150000);
 
-        rental dataRental = new rental();
-        kembali pengembalian = new kembali();
+        daftarMobil dataRental = new rental();
+        daftarMobil pengembalian = new kembali();
         int menu;
 
         do{
@@ -23,10 +23,10 @@ public class sistem {
                     dataRental.tampildaftarMobil(mobil1, mobil2);
                     break;
                 case 2 :
-                    dataRental.prosesRental(rntl, mobil1, mobil2);
+                    dataRental.proses(rntl, mobil1, mobil2);
                     break;
                 case 3 :
-                    pengembalian.PengembalianRental(rntl, mobil1, mobil2);
+                    pengembalian.proses(rntl, mobil1, mobil2);
                     break;
                 case 4 :
                     System.out.println("KELUAR!!!");

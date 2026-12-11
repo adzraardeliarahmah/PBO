@@ -1,5 +1,5 @@
 package sistemRental;
-
+import java.util.Scanner;
 public class daftarMobil{
     public void tampildaftarMobil(mobil mobil1, mobil mobil2) {
         System.out.println("--------------------");
@@ -25,5 +25,9 @@ public class daftarMobil{
         } else {
             System.out.println("TERSEWA");
         }
+    }
+    
+    public void proses(Scanner rntl, mobil mobil1, mobil mobil2){
+        System.out.println("Proses Belum ditentukan");
     }
 }

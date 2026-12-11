@@ -14,8 +14,8 @@ public class rental extends daftarMobil {
     public static int totalsewa(int harga, int sewa) {
         return harga * sewa;
     }
-    
-    public void prosesRental(Scanner rntl, mobil mobil1, mobil mobil2) {
+    @Override 
+    public void proses(Scanner rntl, mobil mobil1, mobil mobil2) {
         tampildaftarMobil(mobil1, mobil2);
         System.out.print("Pilih Mobil : ");
         int pilihan = rntl.nextInt();
